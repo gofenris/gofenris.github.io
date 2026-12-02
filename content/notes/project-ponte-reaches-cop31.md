@@ -41,7 +41,7 @@ We iterated with Anyse to translate her expertise into review logic, product beh
 
 Noah Abbott and Ant Johnson of UserTopia, working with WRI, contributed deeply to the product concepts and design. Country and institutional partners helped ground the work in the people, documents, and processes the tool aims to support.
 
-Fenris helped define the requirements, set the goals for the COP31 prototype, and shape the overall product design. We also developed a significant part of the technical architecture, model and data engineering, and implementation. Dave Gutelius served as technical lead and did most of the heavy lifting required to turn the team’s ideas into a working product.
+Fenris helped define the requirements, set the goals for the COP31 prototype, and shape the overall product design. We also developed a significant part of the technical architecture, model and data engineering, and implementation. [Dave Gutelius](https://www.linkedin.com/in/gutelius/), a veteran Fenris collaborator, served as technical lead and did most of the heavy lifting required to turn the team’s ideas into a working product.
 
 That number of perspectives made the work harder in some ways and stronger in others. Product decisions had to account for climate-finance rules, country needs, user research, institutional priorities, technical constraints, and an ambitious deadline. The prototype became a way to make those perspectives concrete enough to discuss and test.
 
@@ -69,7 +69,7 @@ Ponte is a prototype in private beta. Over the next few months, the team will ga
 
 There is interest in the work. The open question is how to turn that interest into a sustainable product that can serve countries over time. The team is optimistic about finding the partnerships and support needed to make that possible, and Fenris is excited about contributing to the future of Ponte and its strategic approach.
 
-We came away with lessons about translating expert judgment into product, designing around AI features, and making difficult product decisions under tight constraints. We hope to share a separate post about some of those choices and what the team learned, in the coming weeks.
+We came away with lessons about translating expert judgment into product, designing around AI features, and making difficult product decisions under tight constraints. We hope to share a separate post about some of those choices and what the team learned in the coming weeks.
 
 For now, you can [explore the public Project Ponte demonstration](https://www.project-ponte.org/) and read [WRI’s introduction to the project](https://www.wri.org/update/project-ponte-uses-ai-help-countries-apply-climate-finance).
 
