@@ -15,7 +15,7 @@ That’s the core problem we set out to tackle.
 
 Ponte is an AI-assisted tool that helps countries strengthen concept notes before submitting them to the Green Climate Fund. It reviews a draft against GCF criteria and expectations, identifies areas that need more work or stronger evidence, and points users toward relevant evidence and guidance. It also automatically extracts key information from a country’s own climate plans, such as its NDC and NAP, and experts review those extracts so Ponte’s feedback draws on verified facts.
 
-The NDC Partnership and World Resources Institute’s Data Lab developed the prototype with support from the Government of the Netherlands. Fenris contributed to the product strategy and much of the build.
+The [NDC Partnership](https://ndcpartnership.org/) and [World Resources Institute’s Data Lab](https://www.wri.org/data/data-lab) developed the prototype with support from the Government of the Netherlands. Fenris contributed to the product strategy and much of the build.
 
 COP31 was not a product launch. Ponte remains in private beta. The demonstration was an important milestone: a chance to put a working prototype in front of people who understand the problem, gather reactions, and build interest in what might come next.
 
@@ -35,11 +35,14 @@ Ponte brought together more kinds of expertise than most product teams have arou
 
 The NDC Partnership contributed a country-driven perspective and direct knowledge of the barriers countries face when trying to access climate finance. The Partnership is a global coalition that works with countries to turn their climate priorities into action, and climate finance is its members’ most frequently requested area of support.
 
-Anyse Pereira, who served as the project’s GCF expert, brought deep expertise in GCF processes and climate-finance readiness. Her engagement was essential. She understands both what multilateral funds require and the realities facing Small Island Developing States and African countries trying to meet those requirements with limited project-preparation capacity.
+[Anyse Pereira](https://www.linkedin.com/in/anyse-pereira-adaptation-finance-environment-climate/), who served as the project’s GCF expert, brought deep expertise in GCF processes and climate-finance readiness. Her engagement was essential. She understands both what multilateral funds require and the realities facing Small Island Developing States and African countries trying to meet those requirements with limited project-preparation capacity.
+
+> The project's name comes from the Portuguese word for "bridge". Ponte is
+> pronounced POHN-sh \[ˈpõʃ]. Thanks to Anyse for pointing that out to me! 
 
 We iterated with Anyse to translate her expertise into review logic, product behavior, and feedback that could be useful without pretending to replace expert judgment.
 
-Noah Abbott and Ant Johnson of UserTopia, working with WRI, contributed deeply to the product concepts and design. Country and institutional partners helped ground the work in the people, documents, and processes the tool aims to support.
+Noah Abbott and Ant Johnson of [UserTopia](https://usertopia.co/), working with WRI, contributed deeply to the product concepts and design. Country and institutional partners helped ground the work in the people, documents, and processes the tool aims to support.
 
 Fenris helped define the requirements, set the goals for the COP31 prototype, and shape the overall product design. We also developed a significant part of the technical architecture, model and data engineering, and implementation. [Dave Gutelius](https://www.linkedin.com/in/gutelius/), a veteran Fenris collaborator, served as technical lead and did most of the heavy lifting required to turn the team’s ideas into a working product.
 
