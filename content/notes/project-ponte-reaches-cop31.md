@@ -29,7 +29,7 @@ Ponte gives that feedback while leaving the writing and the decisions with the c
 
 The core project group made this choice together, with Fenris helping shape the review goal and translate it into a product the team could test.
 
-### Many Kinds of Expertise, One Product
+### Takes Experts From Many Domains
 
 Ponte brought together more kinds of expertise than most product teams have around one table.
 
@@ -48,7 +48,7 @@ Fenris helped define the requirements, set the goals for the COP31 prototype, an
 
 That number of perspectives made the work harder in some ways and stronger in others. Product decisions had to account for climate-finance rules, country needs, user research, institutional priorities, technical constraints, and an ambitious deadline. The prototype became a way to make those perspectives concrete enough to discuss and test.
 
-### A Collaboration Built Over Time
+### Building on Past Collaborations with WRI
 
 Ponte builds on earlier Fenris work with WRI’s Product Studio and Data Lab, including the NDC Tool and AskWRI. Each project has taught us more about how Fenris and the Product Studio can work together: where responsibilities should sit, how to bring outside expertise into a product process, and how to move from a broad problem toward something specific enough to test.
 
