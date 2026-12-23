@@ -188,3 +188,9 @@ These are deeply experienced engineers and product builders who are themselves e
 **Dave:** No, I don’t pay any attention to Twitter. I’m basically absent from social media now. I look at their repos. Honestly, a lot of us are in WhatsApp groups or Signal groups or whatever. The signal-to-noise ratio in those is so much higher than on social media. I look for these private communities where we can be more open. 
 
 **Aman:** That was really great. Thanks a lot, Dave! 
+
+#### **AI use disclosure**
+*For context on this disclosure, see [Aman's post on
+disclosures.](https://amanahuja.me/posts/disclosure_of_ai_use/)*
+
+> AI tools were used to process and clean the interview transcript, generate subtitles for the sections, and suggest omissions to make the post more concise. Each suggestion or edit was individually reviewed. The authors reviewed and edited the final version the old-fashioned way. 
