@@ -35,25 +35,25 @@ In a sense, what we built was just a prototype. Do you think we were able to pro
 
 There’s friction for everybody, but especially for teams who are already resource-constrained, who aren’t necessarily operating in English on a daily basis and are making decisions according to a multilateral funder’s criteria. They may have to wait a long time for review and feedback, and it can take many iterations of the application. Using the prototype to drive that conversation was super helpful, even if it had wound up being completely throwaway. Which it isn’t.
 
-Then my big question was, what’s technically possible here and still valuable to those folks?
+**Aman Ahuja:** Yeah.
 
-We ran experiments with language models, with simple classifiers, with more deterministic approaches. Could we do something that didn’t just hallucinate a solution here?
+**Dave:**: Then my big question was, what’s technically possible here and still valuable to those folks?
 
-One of the first evaluations we ran was sort of the YOLO mode: "Hey, let’s just throw all of the Green Climate Fund (GCF) requirements and a bunch of sample concept notes into this thing and see what comes back."
+I think different people on the team had different preferred approaches to the technical or product solutions side of this, which is great. What we did really rapidly was set up a few different experiments with models, with more deterministic approaches, with simple classifiers, just trying to figure out, could we do something... 
 
-You could tell pretty quickly that the results would probably mislead those country teams about what to submit, what was wrong, how to improve the application.
+That’s where the rapid prototyping process was super helpful, because we didn’t marry ourselves to any one approach at the outset.
 
-So we started asking, who’s involved in a typical concept note application? Where could we bring in their expertise to validate things along the way? And we built the product around that.
+That was an important part of this: taking a very evaluations-driven, careful approach to how you technically validate potential product pathways pretty rapidly, without necessarily investing a bunch in engineering. And being open to steering: when you hit a wall or an unexpected result that you know is going to add risk to some part of the project, taking another pathway. 
 
-That’s one of the great things about developing today. You can take a different path based on evidence.
+**Aman:** The cost of that pivot is so much smaller now. 
 
-**Aman:** Yeah, the cost of that pivot is much smaller.
+**Dave:** That’s one of the great things about developing today. You can move really rapidly when you have to. You can take a different path based on evidence.
 
-### Is technology really the problem here?
+## Is technology really the problem here?
 
-**Aman:** When anyone wants to build a tool to help with complex systems and processes like this, I’m always asking, "Is technology really the problem here?" That’s a different question from "Is AI good enough?"
+**Aman:** When anyone wants to build a tool to help with complex systems and processes like this, I’m always asking, "Is technology really the solution here?" 
 
-Ponte won’t fix this funding process. But if we can make it easier to navigate, this is one of those rare cases where you can say, "Hey, this might cut months off an application process."
+Ponte won’t fix this complex funding system. But if we can make it easier to navigate, this is one of those rare cases where you can say, "Hey, this might cut months off an application process."
 
 **Dave:** And save money. I was surprised by how much of the work of driving an application can fall to consultants. And those consultants cost money, right? If we can take some of that money and redirect it towards countries and finance projects, that’s pretty high impact.
 
